@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 
 export default function Home() {
   return (
-    <main className="flex flex-1 bg-[#f4f2ec] text-neutral-900">
+    <main className="flex flex-1 bg-[#f4f2ec] text-neutral-900 overflow-x-hidden">
       <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col md:flex-row">
         <aside className="flex shrink-0 flex-row items-center justify-between px-4 py-4 text-xs uppercase tracking-[0.22em] text-neutral-700 sm:px-5 sm:py-6 md:flex-col md:items-start md:gap-6 md:px-6 md:py-10">
           <div className="font-medium">Mark Peabody</div>
@@ -41,14 +41,14 @@ export default function Home() {
           </nav>
         </aside>
 
-        <section className="relative flex flex-1 flex-col">
+        <section className="relative flex flex-1 flex-col min-w-0">
           <motion.div
             initial={{ opacity: 0, scale: 1.03 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, ease: [0.16, 0.84, 0.44, 1] }}
-            className="flex flex-1 items-center justify-center px-4 pb-6 pt-16 sm:px-6 sm:pb-10 md:px-10 md:pb-14 md:pt-20"
+            className="flex flex-1 items-center justify-center px-4 pb-6 pt-12 sm:px-6 sm:pb-10 md:px-10 md:pb-14 md:pt-20"
           >
-            <div className="relative aspect-[4/5] w-full max-w-3xl overflow-hidden bg-[#f4f2ec] sm:aspect-[16/10]">
+            <div className="relative aspect-[4/5] w-full max-w-full overflow-hidden bg-[#f4f2ec] sm:max-w-3xl sm:aspect-[16/10]">
               <SculptureScene className="h-full w-full" />
             </div>
           </motion.div>
